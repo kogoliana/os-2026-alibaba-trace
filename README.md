@@ -137,7 +137,7 @@ Initial hypothesis: the cluster-wide mean CPU utilization is only about 26%, whi
 
 - [x] Week 1: data access, Task 1 exploration, peak-window selection
 - [ ] Week 1: proposal and analysis plan
-- [ ] Week 2: preliminary CPU and memory charts and code
+- [x] Week 2: preliminary CPU and memory charts and code
 - [ ] Week 3: imbalance analysis, OS interpretation, limitations
 - [ ] Week 4: website, reproducibility test, presentation
 
